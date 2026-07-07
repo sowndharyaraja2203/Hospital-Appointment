@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+<h2>🏥 MediCare</h2>
+</div>
+
+<nav>
+<a href="dashboard.html">Dashboard</a>
+<a href="doctors.html">Doctors</a>
+<a href="appointment.html">Book Appointment</a>
+<a href="myappointments.html">My Appointments</a>
+<a href="login.html" id="logout">Logout</a>
+</nav>
+
+</header>
+
+<section class="form-container">
+
+<form class="form-box" id="appointmentForm">
+
+<h2>Book Appointment</h2>
+
+<label>Patient Name</label>
+<input
+type="text"
+id="name"
+placeholder="Enter Patient Name"
+required>
+
+<label>Select Doctor</label>
+<select id="doctor" required>
+
+<option value="">Select Doctor</option>
+
+<option>Dr. Rajesh Kumar</option>
+
+<option>Dr. Priya Sharma</option>
+
+<option>Dr. Arjun Singh</option>
+
+<option>Dr. Meena Devi</option>
+
+</select>
+
+<label>Appointment Date</label>
+<input
+type="date"
+id="date"
+required>
+
+<label>Appointment Time</label>
+<input
+type="time"
+id="time"
+required>
+
+<label>Problem</label>
+<textarea
+id="problem"
+rows="4"
+placeholder="Describe your problem"
+required></textarea>
+
+<button type="submit">
+Book Appointment
+</button>
+
+</form>
+
+</section>
+
+<script src="js/appointment.js"></script>
+
+</body>
+</html>
